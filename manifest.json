@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Avengers Doomsday Spoiler Shield",
+  "version": "2.0",
+  "description": "Blurs or hides Avengers: Doomsday spoilers on YouTube with custom keywords.",
+  "permissions": ["storage"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "css": ["styles.css"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

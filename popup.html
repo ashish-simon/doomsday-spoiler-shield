@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { width: 280px; font-family: system-ui, sans-serif; padding: 14px; margin: 0; color: #1f1f1f; }
+    .header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+    .title { font-weight: 700; font-size: 15px; }
+    .row { display: flex; justify-content: space-between; align-items: center; margin: 10px 0; font-size: 13px; }
+    .input-group { display: flex; gap: 6px; margin-top: 10px; }
+    input[type="text"] { flex: 1; padding: 6px 8px; border: 1px solid #ccc; border-radius: 6px; font-size: 12px; }
+    button.add-btn { background: #1a73e8; color: white; border: none; border-radius: 6px; padding: 6px 10px; cursor: pointer; font-size: 12px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; max-height: 140px; overflow-y: auto; }
+    .tag { background: #f1f3f4; padding: 4px 8px; border-radius: 999px; font-size: 11px; display: flex; align-items: center; gap: 6px; }
+    .tag span { cursor: pointer; color: #d93025; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <span class="title">Spoiler Shield</span>
+    <input type="checkbox" id="toggleShield" />
+  </div>
+
+  <div class="row">
+    <label for="blurMode">Blur instead of hiding</label>
+    <input type="checkbox" id="blurMode" checked />
+  </div>
+
+  <div class="input-group">
+    <input type="text" id="keywordInput" placeholder="Add keyword or channel..." />
+    <button class="add-btn" id="addBtn">Add</button>
+  </div>
+
+  <div class="tags" id="tagList"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
